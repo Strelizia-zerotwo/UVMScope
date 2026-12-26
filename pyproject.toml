@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uvmscope"
+version = "0.4.0"
+requires-python = ">=3.10"
+description = "Inspect NVIDIA UVM Tools event traces offline"
+
+[project.scripts]
+uvmscope = "uvmscope.__main__:main"
+
+[tool.setuptools]
+packages = ["uvmscope"]
+
+[tool.setuptools.package-data]
+uvmscope = ["view.html"]

@@ -1,0 +1,19 @@
+build/
+dist/
+__pycache__/
+*.egg-info/
+*.evt
+*.trace
+*.log
+*.html
+!uvmscope/view.html
+*.csv
+!examples/demo.csv
+
+# Local builds, experiment runs and deployment archives
+/build[0-9]*/
+/dev[0-9]*/
+/run[0-9]*/
+/*.tgz
+/*.tar.gz
+/*.zip
